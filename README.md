@@ -23,57 +23,54 @@
 <img src="https://komarev.com/ghpvc/?username=Mr-Berlin-F-16&style=for-the-badge&color=312E81&label=PROFILE+VIEWS"/>
 
 </div>
-
 ◈ 01 — THE PERSON BEHIND THE CODE
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/SYSTEM-IDENTITY.ts-00D4FF?style=for-the-badge&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/PROFILE-MR%20BERLIN-7C3AED?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/PROFILE-MR%20BERLIN-00D4FF?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/MINDSET-CREATIVE%20%26%20ANALYTICAL-7C3AED?style=for-the-badge"/>
 
 </div>
 
 typescript
-╭──────────────────── MR BERLIN / IDENTITY.ts ────────────────────╮
-│                                                                 │
-│  const identity = {                                             │
-│                                                                 │
-│    name:       "MR BERLIN",                                     │
-│    identity:   "Technology Enthusiast",                         │
-│    mindset:    "Creative & Analytical",                         │
-│                                                                 │
-│    mission: [                                                   │
-│      "Explore",                                                 │
-│      "Engineer",                                                │
-│      "Innovate"                                                 │
-│    ],                                                           │
-│                                                                 │
-│    vision: "Turning Imagination Into Reality",                  │
-│                                                                 │
-│    coreInterests: [                                             │
-│      "Software Engineering",                                    │
-│      "Artificial Intelligence",                                 │
-│      "Programming & Development",                               │
-│      "Cybersecurity & Digital Defense",                         │
-│      "Cloud & Infrastructure",                                  │
-│      "Modern Web Technologies",                                 │
-│      "Open Source Innovation"                                   │
-│    ],                                                           │
-│                                                                 │
-│    philosophy: {                                                │
-│      learn:  "Never stop learning.",                            │
-│      create: "Never stop creating.",                            │
-│      evolve: "Never stop evolving."                             │
-│    }                                                            │
-│  };                                                             │
-│                                                                 │
-│  // Technology is more than writing code.                       │
-│  // It's about solving problems, exploring possibilities,       │
-│  // creating meaningful experiences, and building things        │
-│  // that can shape tomorrow.                                    │
-│                                                                 │
-╰─────────────────────────────────────────────────────────────────╯
+const identity = {
+  name: "MR BERLIN",
+  identity: "Technology Enthusiast",
+  mindset: "Creative & Analytical",
 
+  mission: [
+    "Explore",
+    "Engineer",
+    "Innovate"
+  ],
+
+  vision: "Turning Imagination Into Reality",
+
+  coreInterests: [
+    "Software Engineering",
+    "Artificial Intelligence",
+    "Programming & Development",
+    "Cybersecurity & Digital Defense",
+    "Cloud & Infrastructure",
+    "Modern Web Technologies",
+    "Open Source Innovation"
+  ],
+
+  philosophy: {
+    learn: "Never stop learning.",
+    create: "Never stop creating.",
+    evolve: "Never stop evolving."
+  }
+};
+
+/*
+  Technology is more than writing code.
+
+  It's about solving problems,
+  exploring possibilities,
+  creating meaningful experiences,
+  and building things that can shape tomorrow.
+*/
 ◈ 02 — THE TECHNOLOGY GALAXY
 💻 Programming Languages
 

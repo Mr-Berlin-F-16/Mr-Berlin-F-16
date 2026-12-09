@@ -1,76 +1,78 @@
+🌌 MR BERLIN | THE DIGITAL ARCHITECT
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:050816,40:102A56,75:542B91,100:00C8FF&height=250&section=header&text=MR%20BERLIN&fontSize=75&fontColor=ffffff&animation=fadeIn&fontAlignY=43&desc=ENGINEER%20YOUR%20DREAMS%20%7C%20BUILD%20THE%20FUTURE&descAlignY=65&descSize=15" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=300&color=0:020617,25:0B1F45,55:312E81,80:6D28D9,100:00D4FF&text=MR%20BERLIN&fontSize=85&fontColor=FFFFFF&animation=fadeIn&fontAlignY=45&desc=BEYOND%20LIMITS%20%E2%80%A2%20BEYOND%20IMAGINATION&descSize=15&descAlignY=65" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=900&color=00C8FF&center=true&vCenter=true&width=750&lines=Welcome+to+MR+BERLIN's+Digital+Universe;Programming+%7C+Technology+%7C+Innovation;Explore+More.+Learn+More.+Build+More.;Turning+Ideas+Into+Reality." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2500&pause=700&color=00D4FF&center=true&vCenter=true&width=800&lines=WELCOME+TO+MY+DIGITAL+WORLD;I+DON'T+JUST+WRITE+CODE%2C+I+CREATE+FUTURE;ENGINEERING+IDEAS+INTO+REALITY;THINK+BEYOND.+BUILD+WITHOUT+LIMITS." width="100%"/>
 
 <br/>
 
-<img src="https://img.shields.io/badge/PROFILE-MR%20BERLIN-00C8FF?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/MINDSET-INNOVATION-702CF5?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/STATUS-ALWAYS%20LEARNING-123C69?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/IDENTITY-MR%20BERLIN-00D4FF?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/MINDSET-FUTURE%20DRIVEN-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/MODE-INNOVATION-0F766E?style=for-the-badge"/>
 
 <br/><br/>
 
-<a href="https://github.com/Mr-Berlin-F-16">
-<img src="https://img.shields.io/badge/GitHub-Follow-0D1117?style=for-the-badge&logo=github"/>
-</a>
+![GitHub](https://img.shields.io/badge/EXPLORE%20MY%20GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=00D4FF)
 
 </div>
 
-👨‍💻 ABOUT ME
+◈ 01 — THE PERSON BEHIND THE CODE
 yaml
-Name: MR BERLIN
-Role: Technology Enthusiast
-Mission: Explore | Learn | Develop | Innovate
+╔══════════════════════════════════════╗
+║          SYSTEM IDENTITY             ║
+╚══════════════════════════════════════╝
 
-Interests:
+Name       : MR BERLIN
+Identity   : Technology Enthusiast
+Mindset    : Creative & Analytical
+Mission    : Explore • Engineer • Innovate
+Vision     : Turning Imagination Into Reality
+
+CORE INTERESTS:
   - Software Engineering
-  - Programming Languages
   - Artificial Intelligence
-  - Web Development
-  - Mobile Development
-  - Cybersecurity
-  - Cloud Computing
-  - Open Source
-  - Digital Innovation
+  - Programming & Development
+  - Cybersecurity & Digital Defense
+  - Cloud & Infrastructure
+  - Modern Web Technologies
+  - Open Source Innovation
 
-Philosophy:
-  Learn continuously.
-  Think creatively.
-  Build intelligently.
+PERSONAL RULE:
+  Never stop learning.
+  Never stop creating.
+  Never stop evolving.
 
 
-I'm passionate about technology, programming, software development, and discovering the endless possibilities of the digital world.
+I believe technology is more than writing code. It's about solving problems, exploring possibilities, creating meaningful experiences, and building things that can shape tomorrow.
 
-I enjoy exploring different programming languages, experimenting with modern tools, and transforming creative ideas into practical solutions.
-
-⚡ COMPLETE TECHNOLOGY UNIVERSE
+◈ 02 — THE TECHNOLOGY GALAXY
 💻 Programming Languages
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,cpp,c,cs,java,javascript,typescript,rust,go,php,ruby,swift,kotlin,dart,lua,r,scala,perl,haskell,elixir,clojure,erlang,ocaml,fortran,matlab,assembly,solidity,zig,nim,julia&perline=10"/>
+<img src="https://skillicons.dev/icons?i=python,cpp,c,cs,java,javascript,typescript,rust,go,php,ruby,swift,kotlin,dart,lua,r,scala,perl,haskell,elixir,zig,julia&perline=11"/>
 </p>
 
-🌐 Web Development
+🌐 Web Engineering
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,sass,less,bootstrap,tailwind,react,nextjs,vue,nuxtjs,angular,svelte,astro,webpack,vite,nodejs,express,nestjs,bun,deno&perline=10"/>
+<img src="https://skillicons.dev/icons?i=html,css,sass,tailwind,bootstrap,react,nextjs,vue,angular,svelte,astro,nodejs,express,nestjs,bun,deno,vite,webpack&perline=9"/>
 </p>
 
-📱 Mobile & Desktop Development
+📱 Mobile & Application Engineering
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=androidstudio,flutter,reactnative,electron,tauri,qt,swift,kotlin,unity,unreal&perline=10"/>
+<img src="https://skillicons.dev/icons?i=androidstudio,flutter,reactnative,electron,tauri,qt,unity,unreal,swift,kotlin&perline=10"/>
 </p>
 
 🧠 Artificial Intelligence & Data Science
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,sklearn,pandas,numpy,anaconda,jupyter,matlab&perline=10"/>
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,sklearn,pandas,numpy,anaconda,jupyter,matlab&perline=9"/>
 </p>
 
-🗄️ Databases & Storage
+🗄️ Database Engineering
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,sqlite,firebase,supabase,cassandra,dynamodb,elasticsearch&perline=10"/>
@@ -79,123 +81,127 @@ I enjoy exploring different programming languages, experimenting with modern too
 ☁️ Cloud, DevOps & Infrastructure
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=linux,bash,powershell,docker,kubernetes,aws,gcp,azure,terraform,ansible,jenkins,githubactions,nginx,cloudflare,prometheus,grafana&perline=10"/>
+<img src="https://skillicons.dev/icons?i=linux,bash,powershell,docker,kubernetes,aws,gcp,azure,terraform,ansible,jenkins,githubactions,nginx,cloudflare,prometheus,grafana&perline=8"/>
 </p>
 
-🛠️ Tools & Development Environment
+🛠️ Developer Arsenal
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,visualstudio,idea,webstorm,pycharm,vim,neovim,postman,figma&perline=10"/>
+<img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,visualstudio,idea,webstorm,pycharm,vim,neovim,postman,figma&perline=6"/>
 </p>
 
-🚀 AREAS OF INTEREST
+◈ 03 — THE ENGINEERING MINDSET
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" align="center">
 
-💻 Software Engineering
+💻 SOFTWARE ENGINEERING
 
-Building applications and exploring software architecture.
-
-</td>
-<td width="50%">
-
-🌍 Web Development
-
-Creating modern and interactive web experiences.
+Designing intelligent applications and exploring advanced architectures.
 
 </td>
-</tr>
-<tr>
-<td width="50%">
+<td width="50%" align="center">
 
-🤖 Artificial Intelligence
+🤖 ARTIFICIAL INTELLIGENCE
 
 Exploring machine learning and intelligent systems.
 
 </td>
-<td width="50%">
+</tr>
+<tr>
+<td width="50%" align="center">
 
-🔐 Cybersecurity
+🔐 CYBERSECURITY
 
-Learning security principles and defensive technologies.
+Understanding digital security and defensive engineering.
+
+</td>
+<td width="50%" align="center">
+
+🌍 WEB TECHNOLOGIES
+
+Creating beautiful, modern digital experiences.
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" align="center">
 
-☁️ Cloud Computing
+☁️ CLOUD COMPUTING
 
-Discovering cloud platforms and infrastructure.
+Exploring scalable infrastructure and automation.
 
 </td>
-<td width="50%">
+<td width="50%" align="center">
 
-📱 App Development
+📱 APPLICATION DEVELOPMENT
 
-Exploring mobile and desktop application development.
+Building experiences across mobile and desktop platforms.
 
 </td>
 </tr>
 </table>
 
-📊 GITHUB ANALYTICS
+◈ 04 — GITHUB COMMAND CENTER
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Mr-Berlin-F-16&show_icons=true&hide_border=true&bg_color=080D18&title_color=00C8FF&icon_color=A78BFA&text_color=FFFFFF&rank_icon=github"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Mr-Berlin-F-16&show_icons=true&hide_border=true&bg_color=050816&title_color=00D4FF&icon_color=9333EA&text_color=FFFFFF&rank_icon=github"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mr-Berlin-F-16&layout=compact&hide_border=true&bg_color=080D18&title_color=00C8FF&text_color=FFFFFF&langs_count=12"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mr-Berlin-F-16&layout=compact&hide_border=true&bg_color=050816&title_color=00D4FF&text_color=FFFFFF&langs_count=10"/>
+
+<br/><br/>
+
+<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=Mr-Berlin-F-16&hide_border=true&background=050816&ring=00D4FF&fire=9333EA&currStreakLabel=00D4FF&sideLabels=FFFFFF&dates=94A3B8"/>
 
 <br/>
 
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=Mr-Berlin-F-16&hide_border=true&background=080D18&ring=00C8FF&fire=A78BFA&currStreakLabel=00C8FF&sideLabels=FFFFFF&dates=8493AC"/>
+<img src="https://github-profile-trophy.vercel.app/?username=Mr-Berlin-F-16&theme=onestar&no-frame=true&no-bg=true&margin-w=8&column=6" width="100%"/>
 
 </div>
 
-🐍 CONTRIBUTION SNAKE
+◈ 05 — THE CONTRIBUTION MATRIX
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Mr-Berlin-F-16/Mr-Berlin-F-16/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
+<img src="https://raw.githubusercontent.com/Mr-Berlin-F-16/Mr-Berlin-F-16/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
 
 </div>
 
-🌌 MY PHILOSOPHY
+◈ 06 — THE BERLIN PHILOSOPHY
 
 <div align="center">
 
-"DREAM BIG. THINK DEEP. CODE SMART."
-"THE FUTURE BELONGS TO THOSE WHO BUILD IT."
+<img src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0:020617,50:312E81,100:0891B2&text=THINK%20BEYOND.&fontSize=40&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=BUILD%20WHAT%20DOESN'T%20EXIST%20YET.&descSize=14&descAlignY=65" width="100%"/>
+
+"DREAM WITHOUT LIMITS. ENGINEER WITHOUT FEAR."
+"CODE IS MY LANGUAGE. INNOVATION IS MY DESTINATION."
 
 <br/>
 
 <img src="https://img.shields.io/badge/THINK-CREATIVELY-123C69?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/BUILD-INTELLIGENTLY-542B91?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/NEVER-STOP%20LEARNING-00A6C8?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/BUILD-BOLDLY-542B91?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/EVOLVE-ALWAYS-007F9E?style=for-the-badge"/>
 
 </div>
 
-🤝 CONNECT WITH ME
+◈ 07 — CONNECT TO MY UNIVERSE
 
 <div align="center">
 
 <a href="https://github.com/Mr-Berlin-F-16">
-<img src="https://img.shields.io/badge/GitHub-MR%20BERLIN-0D1117?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GITHUB-MR%20BERLIN-0D1117?style=for-the-badge&logo=github&logoColor=00D4FF"/>
 </a>
 
-</div>
+<br/><br/>
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:123C69,100:702CF5&height=130&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:020617,40:123C69,75:542B91,100:00D4FF&section=footer" width="100%"/>
 
 © MR BERLIN
 
-BUILT WITH PASSION. POWERED BY CURIOSITY. DRIVEN BY INNOVATION.
+BUILT WITH PASSION • POWERED BY CURIOSITY • DRIVEN BY INNOVATION
 
-<img src="https://img.shields.io/badge/STATUS-LEARNING%20%7C%20BUILDING%20%7C%20INNOVATING-00C8FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/SYSTEM-LEARNING%20%7C%20BUILDING%20%7C%20EVOLVING-00D4FF?style=flat-square"/>
 
 </div>
